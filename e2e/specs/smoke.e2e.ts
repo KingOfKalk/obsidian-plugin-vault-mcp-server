@@ -22,11 +22,6 @@ describe('smoke', function () {
     await client.close();
   });
 
-  // TEMPORARY (#577): proves a failing e2e job fails `build`. Reverted before merge.
-  it('fails on purpose', function () {
-    expect(1).toBe(2);
-  });
-
   it('plugin is enabled', async function () {
     const enabled = await browser.executeObsidian(
       ({ app }, id) =>
