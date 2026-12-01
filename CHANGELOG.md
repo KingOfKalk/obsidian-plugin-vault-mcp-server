@@ -4,6 +4,16 @@
 > were renamed from `vX.Y.Z` (and `obsidian-mcp-v1.1.0`) to `X.Y.Z`; old links
 > containing `v` no longer resolve.
 
+## [5.3.1](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.0...5.3.1) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump the dev-deps group with 4 updates ([#573](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/573)) ([8bbc891](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/8bbc8910fe30d56bb38263ad33d4052a487aa0c7))
+* **deps-dev:** Bump the dev-deps group with 4 updates ([#575](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/575)) ([72c9c9e](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/72c9c9efdf4ab6389df07d1fafff6a68f0a3bae0))
+* **deps:** Bump actions/create-github-app-token ([f6ad868](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/f6ad8684a9c7e980c42b8e76cf3a81a1b0f65444))
+* **deps:** Bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the github-actions group across 1 directory ([#576](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/576)) ([f6ad868](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/f6ad8684a9c7e980c42b8e76cf3a81a1b0f65444))
+
 ## [5.3.0](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.2.2...5.3.0) (2026-11-13)
 
 
