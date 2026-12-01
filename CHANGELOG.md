@@ -4,6 +4,19 @@
 > were renamed from `vX.Y.Z` (and `obsidian-mcp-v1.1.0`) to `X.Y.Z`; old links
 > containing `v` no longer resolve.
 
+## [5.3.2](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.1...5.3.2) (2026-12-01)
+
+
+### Continuous Integration
+
+* fail the required build check when an e2e job fails ([#578](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/578)) ([1e717f2](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/1e717f2673e166a590919226a71f79bb930629f8))
+* notify-failure reacts to failures on main only ([#582](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/582)) ([c6202c7](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/c6202c70eeae5d0a77361cab3dfb5c578a2f52fd))
+
+
+### Miscellaneous Chores
+
+* **deps:** update cross-spawn to 7.1.2 and glob to 14.0.7 ([#583](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/583)) ([cace3a5](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/cace3a5ef8d140767ec5341419795d9201549296))
+
 ## [5.3.1](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.0...5.3.1) (2026-12-01)
 
 
