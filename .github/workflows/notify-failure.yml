@@ -4,6 +4,9 @@ on:
   workflow_run:
     workflows: [CI, Release]
     types: [completed]
+    # Only failures on main file an issue; pull request runs show their own
+    # red checks (#580).
+    branches: [main]
 
 permissions: {}
 
