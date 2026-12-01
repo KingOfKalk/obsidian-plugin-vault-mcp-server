@@ -145,12 +145,12 @@ This project uses [Conventional Commits](https://www.conventionalcommits.org/):
 
 ### CI results
 
-The `CI` workflow runs `lint` first, then `test` and `e2e` in parallel, then `build` once `test` and both `e2e` jobs have passed. A failed job skips the jobs after it. Open a run (the **Details** link of a check on the PR) and look at its **Summary** page:
+The `CI` workflow runs `lint` first, then `test` and `e2e` in parallel, then `build`. A failed `lint` skips `test` and `e2e`; `build` always starts and fails unless `test` and both `e2e` jobs passed. Open a run (the **Details** link of a check on the PR) and look at its **Summary** page:
 
 - **lint** lists every ESLint finding, type error and out-of-date generated doc file. ESLint and `tsc` findings also show up as annotations on the affected lines in the PR's **Files changed** tab.
 - **test** shows Vitest's results and a coverage table with the thresholds from `vitest.config.ts`, then the size of the agent-facing surface compared with `docs/surface-baseline.json` on `main` (see [Tool surface budget](#tool-surface-budget)).
-- **e2e** runs `npm run test:e2e` in headless Obsidian, once per pinned Obsidian version (`e2e (minimum)`, `e2e (current)`). The two jobs are not required checks themselves, but `build` waits for them, so a failing e2e job skips `build` and blocks the merge.
-- **build** runs only after `test` and both `e2e` jobs passed. It shows the size of `main.js` (raw and gzipped) compared with the latest `main` build, and links the artifact `vault-mcp-server-<short-sha>`. It holds `main.js`, `manifest.json` and `styles.css` for 14 days. To try the PR in Obsidian, copy the three files into `<vault>/.obsidian/plugins/vault-mcp-server/` of a test vault and reload the plugin.
+- **e2e** runs `npm run test:e2e` in headless Obsidian, once per pinned Obsidian version (`e2e (minimum)`, `e2e (current)`). The two jobs are not required checks themselves, but a failing e2e job fails the required `build` check and blocks the merge.
+- **build** is the required check that stands for `test` and both `e2e` jobs. Its first step fails it when one of them did not pass (a skipped required check would count as passed). Otherwise it shows the size of `main.js` (raw and gzipped) compared with the latest `main` build, and links the artifact `vault-mcp-server-<short-sha>`. It holds `main.js`, `manifest.json` and `styles.css` for 14 days. To try the PR in Obsidian, copy the three files into `<vault>/.obsidian/plugins/vault-mcp-server/` of a test vault and reload the plugin.
 
 The summaries are written by `scripts/ci-summary.ts`. You can run it locally with `npx tsx scripts/ci-summary.ts <command> …`; it prints the Markdown to stdout when `GITHUB_STEP_SUMMARY` is not set.
 
@@ -163,7 +163,7 @@ The summaries are written by `scripts/ci-summary.ts`. You can run it locally wit
 - `publish`: downloads that artifact and attaches the files to the release with `gh release upload --clobber` (`contents: write`). No checkout and no npm, so no dependency code runs with the write token.
 - `versions-json`: when the release PR changed, adds its version to `versions.json` on the release branch (App token; no `GITHUB_TOKEN` permissions).
 
-Actions in `release.yml`, `dependabot-auto-merge.yml` and `.github/actions/setup` are pinned by full commit SHA with a `# vX.Y.Z` comment; Dependabot updates the pins.
+Actions in all workflows and in `.github/actions/setup` are pinned by full commit SHA with a `# vX.Y.Z` comment; Dependabot updates the pins.
 
 ### Release App token
 

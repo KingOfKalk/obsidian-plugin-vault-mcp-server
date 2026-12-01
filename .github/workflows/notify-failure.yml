@@ -4,14 +4,19 @@ on:
   workflow_run:
     workflows: [CI, Release]
     types: [completed]
+    # Only failures on main file an issue; pull request runs show their own
+    # red checks (#580).
+    branches: [main]
 
-permissions:
-  issues: write
+permissions: {}
 
 jobs:
   file-issue:
     if: ${{ github.event.workflow_run.conclusion == 'failure' }}
     runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
     steps:
       - name: Create or comment on failure issue
         env:
