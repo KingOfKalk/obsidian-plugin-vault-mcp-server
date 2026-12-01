@@ -5,13 +5,15 @@ on:
     workflows: [CI, Release]
     types: [completed]
 
-permissions:
-  issues: write
+permissions: {}
 
 jobs:
   file-issue:
     if: ${{ github.event.workflow_run.conclusion == 'failure' }}
     runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
     steps:
       - name: Create or comment on failure issue
         env:
