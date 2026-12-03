@@ -4,6 +4,13 @@
 > were renamed from `vX.Y.Z` (and `obsidian-mcp-v1.1.0`) to `X.Y.Z`; old links
 > containing `v` no longer resolve.
 
+## [5.3.3](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.2...5.3.3) (2026-12-03)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump the dev-deps group with 6 updates ([#585](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/585)) ([7e19229](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/7e1922953527ee0de0706e974b3845a6c65b2107))
+
 ## [5.3.2](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.1...5.3.2) (2026-12-01)
 
 
