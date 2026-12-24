@@ -4,6 +4,20 @@
 > were renamed from `vX.Y.Z` (and `obsidian-mcp-v1.1.0`) to `X.Y.Z`; old links
 > containing `v` no longer resolve.
 
+## [5.3.3](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.2...5.3.3) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump the dev-deps group with 2 updates ([#588](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/588)) ([fb54ab6](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/fb54ab6456cd39bbb4e8d0ae06bdf0dfbacec45c))
+* **deps-dev:** Bump the dev-deps group with 3 updates ([#594](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/594)) ([aef2fdd](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/aef2fdd5e13c6dd87316c9906f916f77c8d17a56))
+* **deps-dev:** Bump the dev-deps group with 6 updates ([#585](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/585)) ([7e19229](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/7e1922953527ee0de0706e974b3845a6c65b2107))
+* **deps-dev:** Bump the dev-deps group with 7 updates ([#591](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/591)) ([0ca63b9](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/0ca63b9bb57bff668e528475f5b2aff327370953))
+* **deps:** Bump actions/setup-node ([e601dea](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/e601dea7efe97a3edf704ae97acd45463516439a))
+* **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 in /.github/actions/setup in the github-actions group across 1 directory ([#589](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/589)) ([e601dea](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/e601dea7efe97a3edf704ae97acd45463516439a))
+* **deps:** Bump obsidian ([4ddaf27](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/4ddaf27108c031d44cb251d0fe2aad87e5177182))
+* **deps:** Bump obsidian from 1.14.4 to 1.16.0 in the production-deps group across 1 directory ([#587](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/issues/587)) ([4ddaf27](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/commit/4ddaf27108c031d44cb251d0fe2aad87e5177182))
+
 ## [5.3.2](https://github.com/KingOfKalk/obsidian-plugin-vault-mcp-server/compare/5.3.1...5.3.2) (2026-12-01)
 
 
